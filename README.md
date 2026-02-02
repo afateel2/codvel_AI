@@ -29,7 +29,7 @@ The system is designed to be:
 - **Embeddings:** HuggingFace `all-MiniLM-L6-v2`
 
 ## Repo Structure
-
+```
 Codvel-AI-Core/
 │
 ├── datasets/ # Scraped and organized codebase
@@ -44,7 +44,7 @@ Codvel-AI-Core/
 ├── LLM.py # FastAPI inference server
 ├── chroma_db/ # Persisted vector database
 └── README.md
-
+```
 ---
 
 ## Contents Overview
@@ -88,9 +88,9 @@ A FastAPI server that exposes a `/generate` endpoint on port `8000`.
 3. **Retreive Code Files:**
    Run the cells in GitScraper.ipynb to populate `datasets`
 4. **Start Ollama:**
-   - Ensure Ollama is running and you have the llama3.1:8b model, Command to do so: ollama pull llama3.1:8b
+   - Ensure Ollama is running and you have the llama3.1:8b model, Command to do so: `ollama pull llama3.1:8b`
    - You may use a smaller model (e.g. llama3.2:3b) or other models depending on your device specifications.
 5. **Ingest Data:**
-   python ChromaIngestion.py to ingest ChromaDB
+   `python ChromaIngestion.py` to ingest ChromaDB
 6. **Launch API:**
    python LLM.py and the API will be available at: http://localhost:8000
