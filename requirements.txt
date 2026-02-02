@@ -1,0 +1,16 @@
+# Web Server & API
+fastapi
+uvicorn
+
+# LLM Framework & Vector Store
+langchain-chroma
+langchain-huggingface
+langchain-text-splitters
+langchain-community
+
+# Local LLM Interface
+ollama
+
+# Utility
+sentence-transformers
+python-dotenv
